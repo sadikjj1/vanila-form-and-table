@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sub-department form</title>
+    <!-- <link rel="stylesheet" href="/index.css"> -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- <a href="register.html">Go To Registration</a> -->
+    <link rel="registration" href="register.html" />
+  </head>
+  <body>
+    <button id="themeToggle">Mode change</button>
+    <br />
+    <div style="margin: 15px; text-align: center">
+      
+    <h1>Assign yourself to a sub-department</h1>
+    </div>
+    <hr />
+    <form id="mainForm">
+      <h5>আপনার নাম (*):</h5>
+      <input type="text" name="name" placeholder="Your answer" />
+      <span class="error" id="nameError"></span>
+      <br />
+      <h5>আপনি কোন sub-department এ আগ্রহী ? (*)</h5>
+      
+      <br />
+      <div>
+        <label for="id1">
+          <input
+            type="radio"
+            value="ফ্রন্ট-এন্ড ইঞ্জিনিয়ার (সফটওয়্যার ইঞ্জিনিয়ারিং)"
+            name="class"
+            id="id1"
+          />
+          ফ্রন্ট-এন্ড ইঞ্জিনিয়ার (সফটওয়্যার ইঞ্জিনিয়ারিং)
+        </label>
+
+        <br />
+
+        <label for="id2">
+          <input
+            type="radio"
+            value="ব্যাক-এন্ড ইঞ্জিনিয়ার(সফটওয়্যার ইঞ্জিনিয়ারিং)"
+            name="class"
+            id="id2"
+          />
+          ব্যাক-এন্ড ইঞ্জিনিয়ার(সফটওয়্যার ইঞ্জিনিয়ারিং)
+        </label>
+        <br />
+
+        <label for="id3">
+          <input
+            type="radio"
+            value="DevOps & QA(সফটওয়্যার ইঞ্জিনিয়ারিং)"
+            name="class"
+            id="id3"
+          />
+          DevOps & QA(সফটওয়্যার ইঞ্জিনিয়ারিং)
+        </label>
+
+        <br />
+
+        <label for="id4">
+          <input
+            type="radio"
+            value="UI/UX (Figma) (UI/UX ও ডিজাইন)"
+            name="class"
+            id="id4"
+          />
+          UI/UX (Figma) (UI/UX ও ডিজাইন)
+        </label>
+
+        <br />
+        <label for="id5">
+          <input
+            type="radio"
+            value="গ্রাফিক ও সোশ্যাল ডিজাইন(UI/UX ও ডিজাইন)"
+            name="class"
+            id="id5"
+          />
+          গ্রাফিক ও সোশ্যাল ডিজাইন(UI/UX ও ডিজাইন)
+        </label>
+        <br />
+
+        <label for="id6">
+          <input
+            type="radio"
+            value=" বিজনেস অ্যানালিস্ট / এজাইল অ্যানালিস্ট(প্রোডাক্ট ও বিজনেস অ্যানালাইসিস)"
+            name="class"
+            id="id6"
+          />
+          বিজনেস অ্যানালিস্ট / এজাইল অ্যানালিস্ট(প্রোডাক্ট ও বিজনেস
+          অ্যানালাইসিস)
+        </label>
+        <br />
+
+        <label for="id7">
+          <input
+            type="radio"
+            value="প্রোডাক্ট ম্যানেজমেন্ট(প্রোডাক্ট ও বিজনেস অ্যানালাইসিস)"
+            name="class"
+            id="id7"
+          />
+          প্রোডাক্ট ম্যানেজমেন্ট(প্রোডাক্ট ও বিজনেস অ্যানালাইসিস)
+        </label>
+        <br />
+
+        <label for="id8">
+          <input
+            type="radio"
+            value="ডিজিটাল মার্কেটিং(মার্কেটিং ও কাস্টমার সাকসেস)"
+            name="class"
+            id="id8"
+          />
+          ডিজিটাল মার্কেটিং(মার্কেটিং ও কাস্টমার সাকসেস)
+        </label>
+
+        <br />
+        <label for="id9">
+          <input
+            type="radio"
+            value="CRM ও কাস্টমার সাকসেস(মার্কেটিং ও কাস্টমার সাকসেস)"
+            name="class"
+            id="id9"
+          />
+          CRM ও কাস্টমার সাকসেস(মার্কেটিং ও কাস্টমার সাকসেস)
+        </label>
+          <span class="error" id="classError"></span>
+        <span class="error" id="departmentError"></span>
+      </div>
+
+      <h5>ফেসবুক আইডি (*):</h5>
+      <input type="text" name="facebook" placeholder="Your answer" />
+      <span class="error" id="facebookError"></span>
+      <h5>মোবাইল নাম্বার ( হোয়াটসঅ্যাপ) (*):</h5>
+      <input type="text" name="phone" placeholder="01XXXXXXXXX" />
+      <span class="error" id="phoneError"></span>
+      <!-- {pattern="[0-9]{30}"
+        required{} -->
+
+      <h5>ঠিকানা (*):</h5>
+      <input type="text" name="address" placeholder="Your answer" />
+      <span class="error" id="addressError"></span>
+
+      <h5>আপনি কি ডিসকর্ডে আছেন? (*):</h5>
+      
+      <label for="id10">
+        <input type="radio" value="হ্যাঁ" name="Discord" id="id10" />
+        হ্যাঁ
+      </label>
+
+      <label for="id11">
+        <input type="radio" value="না" name="Discord" id="id11" />
+        না
+      </label>
+      <span class="error" id="DiscordError"></span>
+
+      
+
+      <h5>ইমেইল:(*)</h5>
+      <input type="email" name="email" placeholder="Your Email Address" />
+      <span class="error" id="emailError"></span>
+      <br /><br />
+
+      <h5>জেলা নির্বাচন কর (*):</h5>
+      <select name="Division">
+        <option value="" disabled selected>আপনার বিভাগ নির্বাচন করুন</option>
+
+        <option value="Barisal">Barisal</option>
+        <option value="Chattogram">Chattogram</option>
+        <option value="Dhaka">Dhaka</option>
+        <option value="Khulna">Khulna</option>
+        <option value="Mymensingh">Mymensingh</option>
+        <option value="Rajshahi">Rajshahi</option>
+        <option value="Rangpur">Rangpur</option>
+        <option value="Sylhet">Sylhet</option>
+      </select>
+      <span class="error" id="divisionError"></span>
+      <br /><br />
+      <textarea
+        name="feedback"
+        id="feedback"
+        placeholder="Please give us your feedback"
+        rows="5"
+      >
+    </textarea>
+
+      <br /><br />
+      <!-- <input type="submit" value="submit"> -->
+
+      <button type="submit" class="gradient-btn">
+        <span>Submit</span>
+      </button>
+    </form>
+
+    <div style="margin:15px; text-align: center">
+      <h2>Submitted Data Table</h2>
+    </div>
+
+    <div
+      style="
+        width: 90%;
+        margin: 10px auto;
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+      "
+    >
+      <!-- Column select -->
+      <select style="padding: 8px" width="fit-content" 
+       id="searchColumn" style="padding: 8px">
+        <option value="all">All</option>
+        <option value="name">Name</option>
+        <option value="department">Department</option>
+        <option value="facebook">Facebook</option>
+        <option value="phone">Phone</option>
+        <option value="address">Address</option>
+        <option value="email">Email</option>
+        <option value="division">Division</option>
+        <option value="discord">Discord</option>
+      </select>
+
+      <!-- Search input -->
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search..."
+        style="padding: 8px; width: 180px"
+      />
+
+      <!-- Search button -->
+      <button id="searchBtn" style="padding: 8px 12px">Search</button>
+    </div>
+
+
+    <div class="table-container">
+    <table border="1" id="formTable">
+      <thead>
+        <tr>
+          <th data-col="name">Name(↑ ↓)</th>
+          <th data-col="department">Department(↑ ↓)</th>
+          <th data-col="facebook">Facebook(↑ ↓)</th>
+          <th data-col="phone">Phone(↑ ↓)</th>
+          <th data-col="address">Address(↑ ↓)</th>
+          <th data-col="discord">Discord(↑ ↓)</th>
+          <th data-col="email">Email(↑ ↓)</th>
+          <th data-col="division">Division(↑ ↓)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    </div>
+
+    <div id="pagination" style="text-align:center; margin-top:15px;"></div>
+
+    <script src="./first.js"></script>
+  </body>
+</html>

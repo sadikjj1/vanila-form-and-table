@@ -1,0 +1,19 @@
+html,body {
+   height:100%;
+   width:100%;
+   background-color:rgb(143, 143, 226);
+   overflow:hidden;
+   color:white;
+   font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    margin-left: 50px;
+}
+h1 {
+    margin-left: 50px;
+    text-align: center;
+}
+h5{
+    text-decoration: pink;
+}
